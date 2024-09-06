@@ -11,7 +11,7 @@ This page aims to define what to expect before you head over to [deploy TOSCA.](
 ## 3. What does the downloaded folder contain?
 ![image](https://github.com/user-attachments/assets/04138ef5-2a2e-45b3-80f6-99fc2836551a)
 
-## What are the exact outputs after deploying TOSCA?
+## 4. What are the exact outputs after deploying TOSCA?
 You will have access to three things:
 1. Link to TOSCA tool, which looks like this: http://localhost:8181/
 1. Link to Geoserver, to add data into TOSCA, which looks like this: http://localhost:8080/geoserver/web/?0
