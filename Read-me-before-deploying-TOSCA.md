@@ -8,6 +8,11 @@ This page aims to define what to expect before you head over to [deploy TOSCA.](
 * Create a folder on your Desktop, and put the contents you downloaded from Github into it.
 * Put all your geospatial data into the folder assigned for it.
 
-* What does the downloaded folder contain?
+## What does the downloaded folder contain?
 ![image](https://github.com/user-attachments/assets/04138ef5-2a2e-45b3-80f6-99fc2836551a)
 
+## What are the exact outputs after deploying TOSCA?
+You will have access to three things:
+1. Link to TOSCA tool, which looks like this: http://localhost:8181/
+1. Link to Geoserver, to add data into TOSCA, which looks like this: http://localhost:8080/geoserver/web/?0
+1. Link to Geonode, to create citizen participation campaigns, which looks like this: 
