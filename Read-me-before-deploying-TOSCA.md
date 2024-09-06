@@ -6,7 +6,7 @@ This page aims to define what to expect before you head over to [deploy TOSCA.](
 
 ## What else do you need to take care of?
 * Create a folder on your Desktop, and put the contents you downloaded from Github into it.
-* Put all your geospatial data into the folder assigned for it.
+* Put all your geospatial data into the folder assigned for it- called 'geospatial_data_folder'.
 
 ## What does the downloaded folder contain?
 ![image](https://github.com/user-attachments/assets/04138ef5-2a2e-45b3-80f6-99fc2836551a)
