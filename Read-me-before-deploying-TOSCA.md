@@ -1,14 +1,14 @@
 This page aims to define what to expect before you head over to [deploy TOSCA.](https://github.com/digitalcityscience/Tosca-2-Deployment) 
 
-## 1. What do you need to have before deploying TOSCA?
+###  1. What do you need to have before deploying TOSCA?
 * [Docker](https://www.docker.com/products/docker-desktop/) installed
 * A free account in [Maptiler](https://www.maptiler.com/)
 
-## 2. What else do you need to take care of?
+###  2. What else do you need to take care of?
 * Create a folder on your Desktop, and put the contents you downloaded from Github into it.
 * Put all your geospatial data into the folder assigned for it- called 'geospatial_data_folder'.
 
-## 3. What does the downloaded folder contain?
+###  3. What does the downloaded folder contain?
 ![image](https://github.com/user-attachments/assets/04138ef5-2a2e-45b3-80f6-99fc2836551a)
 
 ## 4. What are the exact outputs after deploying TOSCA?
