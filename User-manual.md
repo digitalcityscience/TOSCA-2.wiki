@@ -50,10 +50,11 @@ To add and manage the layers on your map:
 
 ![image](https://github.com/user-attachments/assets/d374ecfe-e257-48b2-8a6e-338f63a6e2be)
 
-### Changing or Editing Layer Settings and Filters
+### 2. Changing or Editing Layer Settings and Filters
 * Changing layer Colors : As we can see, each time the Data visualisation of the layer (line, polygon, points) is different and in random colours. To change the colour of any layer
 * Click on “+” sign on the respective layer >>>click on the coloured box >>> choose a desired colour from the colour palate. This will automatically apply the chosen colour to that layer in the Map. 
 * Adjusting layer Opacity:  Similarly, in case of overlap of multiple layers, the opacity of the layer can also be decreased or increased by sliding the bar of opacity.
+
 ![image](https://github.com/user-attachments/assets/a44bb640-a6ea-445e-b1d7-09fd9d30a5d6)
 _Figure 5: Change colour and opacity_
 
