@@ -10,6 +10,9 @@ This page aims to define what to expect before you head over to [deploy TOSCA.](
 
 ###  3. What does the downloaded folder contain?
 ![image](https://github.com/user-attachments/assets/04138ef5-2a2e-45b3-80f6-99fc2836551a)
+## Components
+* .env- This file is the 'manager'of your tool. It helps you to get your base map from Maptiler, change location of the tool (currently it is set to Kochi), etc.
+* 
 
 ###  4. What are the exact outputs after deploying TOSCA?
 You will have access to three things:
