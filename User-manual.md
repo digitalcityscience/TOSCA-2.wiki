@@ -15,7 +15,7 @@ This section describes the tool interface in detail and explains the components 
 The tool has a simple interface as shown in the image below. Each button and feature is explained below.
 By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels
 
-![image](https://github.com/user-attachments/assets/d4609e25-ee8e-4c01-a80e-13198cceb4f0)
+![image](https://github.com/user-attachments/assets/e849c735-b3bb-4517-899c-ecbe1b473bf2)
 
 
 _​​Figure 1 - Overview of the user interface_
