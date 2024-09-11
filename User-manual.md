@@ -12,11 +12,14 @@ The tool is intended to help cities in urban planning processes such as Master P
 
 This section describes the tool interface in detail and explains the components of the tool.
 ## User interface
+![image](https://github.com/user-attachments/assets/d4609e25-ee8e-4c01-a80e-13198cceb4f0)
+
+
 _​​Figure 1 - Overview of the user interface_
-![image](https://github.com/user-attachments/assets/1bdb7789-b447-468c-b754-cbce6368ff6b)
+
 
 
 By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels.
 _Figure 2 : Datastore and Layers_
-![image](https://github.com/user-attachments/assets/96aa8746-4821-4009-9672-aa723ca5535b)
+
 
