@@ -11,5 +11,6 @@ The tool is intended to help cities in urban planning processes such as Master P
 # 2. Tool interface overview
 
 This section describes the tool interface in detail, and explains the components of the tool.
+## User interface
 ![image](https://github.com/user-attachments/assets/1bdb7789-b447-468c-b754-cbce6368ff6b)
 _​​Figure 1 - Overview of the user interface_
