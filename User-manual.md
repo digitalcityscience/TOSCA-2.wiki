@@ -18,9 +18,7 @@ By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as show
 ![image](https://github.com/user-attachments/assets/376f569d-9ffb-4f8f-8cf7-8d6306b3adbc)
 
 
-_​​Figure 1 - Overview of the user interface_
-_Figure 2 : Datastore and Layers_
-
+Top to bottom: _​​Figure 1 - Overview of the user interface_, _Figure 2 : Datastore and Layers_, _Figure 3 : Process of adding a layer_
 
 * By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels.
 * By clicking on any of the listed options in Datastore, it will open list of all relevant layers available/uploaded on geoserver. The datastore is a way to group layers according to themes, for example if the layer ‘Roads’ is required to be added, click on “Transport Network” and it will open up all transport network related layers.
