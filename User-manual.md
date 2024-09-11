@@ -12,16 +12,15 @@ The tool is intended to help cities in urban planning processes such as Master P
 
 This section describes the tool interface in detail and explains the components of the tool.
 ## User interface
-The tool has a simple interface as shown in the image below. Each button and feature is explained below.
-By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels
+The tool has a simple interface as shown in the image below. Each button and feature is explained below. In general, you will find that the work-flow within the tool optimises layer management by (1) managing and viewing your layers on the left panel (2) editing, analysing your layers on the right panel. You will be introduced to five buttons, namely (i) Datastore - for viewing all your layers uploaded into the tool (ii) Citizen participation tool (iii) Drawing tool (iv) Layers list - to view/edit/analyse all the added layers to the map (v) Buffer tool - to draw buffer areas.
 
 ![image](https://github.com/user-attachments/assets/376f569d-9ffb-4f8f-8cf7-8d6306b3adbc)
 
 
 Top to bottom: _​​Figure 1 - Overview of the user interface_, _Figure 2 : Datastore and Layers_, _Figure 3 : Process of adding a layer_
 
-* By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels.
-* By clicking on any of the listed options in Datastore, it will open list of all relevant layers available/uploaded on geoserver. The datastore is a way to group layers according to themes, for example if the layer ‘Roads’ is required to be added, click on “Transport Network” and it will open up all transport network related layers.
+* By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure: 2. To hide them back click on “<<” and “>>” buttons on respective panels.
+* By clicking on any of the listed options in Datastore, it will open the list of all relevant layers available/uploaded on Geoserver. The datastore is a way to group layers according to themes, for example, if the layer ‘Roads’ is required to be added, click on “Transport Network” and it will open up all transport network related layers.
 * Scroll down to layer “Roads”, and click on “Add to map” button below the particular layer as shown in Figure.3.
 * This will add the layer to the Map and also show it in the layer panel on the right as added. This function will provide convenience to keep track of the layers which are only required to perform the analysis and to avoid endlessly scrolling through the whole list every time.
 
