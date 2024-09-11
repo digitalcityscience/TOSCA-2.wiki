@@ -15,7 +15,8 @@ This section describes the tool interface in detail and explains the components 
 The tool has a simple interface as shown in the image below. Each button and feature is explained below. In general, you will find that the work-flow within the tool optimises layer management by (1) managing and viewing your layers on the left panel (2) editing, analysing your layers on the right panel. You will be introduced to five buttons, namely (i) Datastore - for viewing all your layers uploaded into the tool (ii) Citizen participation tool (iii) Drawing tool (iv) Layers list - to view/edit/analyse all the added layers to the map (v) Buffer tool - to draw buffer areas.
 
 ### Tool interface and adding layers to the map
-![image](https://github.com/user-attachments/assets/376f569d-9ffb-4f8f-8cf7-8d6306b3adbc)
+![image](https://github.com/user-attachments/assets/f1e07578-94a3-41b6-8f34-1ee9d5f14d8e)
+
 
 
 Top to bottom: _​​Figure 1 - Overview of the user interface_, _Figure 2 : Datastore and Layers_, _Figure 3 : Process of adding a layer to the map_
