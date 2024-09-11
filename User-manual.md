@@ -32,7 +32,7 @@ The tool has a simple interface as shown in the image below. Each button and fea
 
 
 
-Top to bottom: _​​Figure 1 - Overview of the user interface_, _Figure 2 : Datastore and Layers_, _Figure 3 : Process of adding a layer to the map_
+_Top to bottom: ​​Figure 1 : Overview of the user interface_, _Figure 2 : Datastore and Layers_, _Figure 3 : Process of adding a layer to the map_
 
 * By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure: 2. To hide them back click on “<<” and “>>” buttons on respective panels.
 * By clicking on any of the listed options in Datastore, it will open the list of all relevant layers available/uploaded on Geoserver. The datastore is a way to group layers according to themes, for example, if the layer ‘Roads’ is required to be added, click on “Transport Network” and it will open up all transport network related layers.
@@ -42,8 +42,18 @@ Top to bottom: _​​Figure 1 - Overview of the user interface_, _Figure 2 : Da
 
 # Functionalities
 ## Visualisation
-### Adding or Deleting a Layer
+### 1. Adding or Deleting a Layer to the map
 To add and manage the layers on your map: 
 * Add layer: Click the "Add to Map" button below the layer to add the chosen layer to the map. This will add it both to the map and to the layer panel on the right. 
 * Delete layer: To remove a layer, click the ![image](https://github.com/user-attachments/assets/a15dc956-6638-4fd2-8c4a-cddfcd276eca) button next to the layer name in the panel, and then press "Delete" This will remove the layer from both the map and the panel. 
 * Hide layer Temporarily: In case of multiple added layers to the map, to temporarily hide some without deleting them, click the ![image](https://github.com/user-attachments/assets/ff1fb510-9040-4d9f-a06c-1fe3e0df8d1b)  button in the left corner of the respective layer. This will temporarily hide the layer from Map/view.
+
+![image](https://github.com/user-attachments/assets/d374ecfe-e257-48b2-8a6e-338f63a6e2be)
+
+### Changing or Editing Layer Settings and Filters
+* Changing layer Colors : As we can see, each time the Data visualisation of the layer (line, polygon, points) is different and in random colours. To change the colour of any layer
+* Click on “+” sign on the respective layer >>>click on the coloured box >>> choose a desired colour from the colour palate. This will automatically apply the chosen colour to that layer in the Map. 
+* Adjusting layer Opacity:  Similarly, in case of overlap of multiple layers, the opacity of the layer can also be decreased or increased by sliding the bar of opacity.
+![image](https://github.com/user-attachments/assets/a44bb640-a6ea-445e-b1d7-09fd9d30a5d6)
+_Figure 5: Change colour and opacity_
+
