@@ -12,14 +12,20 @@ The tool is intended to help cities in urban planning processes such as Master P
 
 This section describes the tool interface in detail and explains the components of the tool.
 ## User interface
+The tool has a simple interface as shown in the image below. Each button and feature is explained below.
+By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels
+
 ![image](https://github.com/user-attachments/assets/d4609e25-ee8e-4c01-a80e-13198cceb4f0)
 
 
 _​​Figure 1 - Overview of the user interface_
-
-
-
-By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels.
 _Figure 2 : Datastore and Layers_
+
+
+* By clicking on 1. Datastore and 2. Layers, the pop-up panel will show up as shown in Figure:2. To hide them back click on “<<” and “>>” buttons on respective panels.
+* By clicking on any of the listed options in Datastore, it will open list of all relevant layers available/uploaded on geoserver. The datastore is a way to group layers according to themes, for example if the layer ‘Roads’ is required to be added, click on “Transport Network” and it will open up all transport network related layers.
+* Scroll down to layer “Roads”, and click on “Add to map” button below the particular layer as shown in Figure.3.
+* This will add the layer to the Map and also show it in the layer panel on the right as added. This function will provide convenience to keep track of the layers which are only required to perform the analysis and to avoid endlessly scrolling through the whole list every time.
+
 
 
