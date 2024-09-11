@@ -14,7 +14,7 @@ This section describes the tool interface in detail and explains the components 
 ## User interface
 The tool has a simple interface as shown in the image below. Each button and feature is explained below. In general, you will find that the work-flow within the tool optimises layer management by (1) managing and viewing your layers on the left panel (2) editing, analysing your layers on the right panel. You will be introduced to five buttons, namely (i) Datastore - for viewing all your layers uploaded into the tool (ii) Citizen participation tool (iii) Drawing tool (iv) Layers list - to view/edit/analyse all the added layers to the map (v) Buffer tool - to draw buffer areas.
 
-### Tool interface and adding layers to the map
+### Broad features and functions
 1. **Datastore**: This button opens up the section on the left panel and stores all the uploaded layers in the tool. This data has to be uploaded through the Geoserver, for more information, you can check this page. You can define this panel based on your need, and group data lyers based on themes. Example: The 'Transporation' section in the Datastore can have only layers related to the transportation theme such as primary roads, secondary roads, footpaths, etc.
 
 2. **Layers**: The button opens up the right panel, where you can see only the layers you have added to the map. This helps you work only with what you need, without the need to scroll endlessly. In this panel, you can change the colours of the layers, change opacity and run queries on the data, such as attribute filtering and geometry filtering.
@@ -27,6 +27,7 @@ The tool has a simple interface as shown in the image below. Each button and fea
 
 6. **Buffer tool**: This button helps you to create buffers from lines, points and polygons. You can also save the buffer created as a temporary layer that will show up o the right panel.
  
+### Tool interface and adding layers to the map
 ![image](https://github.com/user-attachments/assets/f1e07578-94a3-41b6-8f34-1ee9d5f14d8e)
 
 
