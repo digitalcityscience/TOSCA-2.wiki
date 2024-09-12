@@ -20,4 +20,4 @@ You will have access to three things:
 1. Link to TOSCA tool, which looks like this: http://localhost:8181/
 2. Link to Geoserver, to add data into TOSCA, which looks like this: http://localhost:8080/geoserver/web/?0
 3. Link to TOSCA citizen participation tool, which looks like this: http://localhost:8181/participation
-1. Link to Geonode, to create citizen participation campaigns, which looks like this: http://localhost:8181/admin
+1. Link to Geonode, to create citizen participation campaigns, which looks like this: http://localhost/admin
