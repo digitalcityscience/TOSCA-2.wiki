@@ -35,6 +35,8 @@ What to check before starting your data upload into TOSCA:
 
 ![38](https://github.com/user-attachments/assets/807b3cab-3116-4c3e-a93f-59d89cb1b18d)
 
+Give a name to the layer under 'Data source name' and 'Description'.
+
 ## Choose the layer
 
 8. Click on 'Shapefile location' -> Browse 
