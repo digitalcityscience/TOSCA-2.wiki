@@ -13,7 +13,7 @@ This page aims to define what to expect before you head over to [deploy TOSCA.](
 ## Components
 * .env- This file is the 'manager'of your tool. It helps you to get your base map from Maptiler, change location of the tool (currently it is set to Kochi), etc.
 * geospatial_data_folder- This is where you put all your geospatial data.
-* Tosca-Build-app- This is the main component you need to build your application.
+* Tosca-Build-app- This is the main component you need to build your application (for the first time).
 
 ###  4. What are the exact outputs after deploying TOSCA?
 You will have access to three things:
