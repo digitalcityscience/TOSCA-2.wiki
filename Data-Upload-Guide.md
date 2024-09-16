@@ -9,7 +9,7 @@ What to check before starting your data upload into TOSCA:
 
 ![28](https://github.com/user-attachments/assets/7b693528-bf3d-487f-a036-fb711d257708)
 
-2. The first step is to go to the 'Geofence Data rules' -> 'Add new rule' -> Click 'Save'.
+2. The first step is to go to the 'Geofence Data rules' on the bottom left -> 'Add new rule' -> Click 'Save'.
 ![image](https://github.com/user-attachments/assets/d837caae-4ecf-4c44-9518-8109d199df2a)
 
 ![image](https://github.com/user-attachments/assets/59412ebd-623f-4d2e-8de7-75909dcce848)
