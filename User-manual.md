@@ -92,6 +92,7 @@ Within the layer setting (‘+’ Button) of each layer, there are two options a
 2. Geometry Filtering : Filtering spatial data based on the shape, size, or spatial relationships of features is called Geometry Filtering.
 
 ![image](https://github.com/user-attachments/assets/a25ef41d-c49a-44fc-a661-96a9b4c07e88)
+
 _Figure 9: Layer settings – filtering options_
 
 ### 
