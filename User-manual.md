@@ -49,6 +49,7 @@ To add and manage the layers on your map:
 * Hide layer Temporarily: In case of multiple added layers to the map, to temporarily hide some without deleting them, click the ![image](https://github.com/user-attachments/assets/ff1fb510-9040-4d9f-a06c-1fe3e0df8d1b)  button in the left corner of the respective layer. This will temporarily hide the layer from Map/view.
 
 ![image](https://github.com/user-attachments/assets/d374ecfe-e257-48b2-8a6e-338f63a6e2be)
+_Figure 4: ![image](https://github.com/user-attachments/assets/428cd18a-6962-4872-99c0-50c652a84c16)_
 
 ### 2. Changing or Editing Layer Settings and Filters
 * Changing layer Colors : As we can see, each time the Data visualisation of the layer (line, polygon, points) is different and in random colours. To change the colour of any layer
@@ -57,4 +58,31 @@ To add and manage the layers on your map:
 
 ![image](https://github.com/user-attachments/assets/a44bb640-a6ea-445e-b1d7-09fd9d30a5d6)
 _Figure 5: Change colour and opacity_
+
+### 3. Drawing on the map
+The DRAW tool can be used to draw points, lines, and polygon on the Map and add it as a temporary layer. (It can be used while explaining or having a discussion regarding/on the Map.) Specifically polygon can be useful to filter data when performing the analysis in only a selected small area of the city.
+
+Example: In the case of Analysis of ‘Roadways’ situated in a small area of `Chennai’: 
+* click on 'Create' tool >>> select the mode Polygon >>> click on 'Start Drawing' button as shown in Figure 6.
+
+![image](https://github.com/user-attachments/assets/670fb2e0-2076-4f05-9c5c-2c12caaab683)
+_Figure 6 – functionality of DRAW tool (Create your drawings)_
+
+* Draw a polygon outlining the desired area where the analysis is supposed to be done >>> Type the new layer name as  'Area_of_interest' >>> click on 'Add Layer' button as shown in Figure 7.
+
+![image](https://github.com/user-attachments/assets/9ac80bdf-3fd6-4971-bdf1-5d68ee2f08d2)
+_Figure 7 : DRAW/Create tool – Editing your drawing_
+
+* This will add a layer of polygon named Area_of_interest  to the layer panel. Remember this would be a temporary layer and with each time refreshing or closing the session , it will disappear.
+* It is also possible to edit the shape of polygon but remember this is possible only before it is saved as a layer. /clicking on Add Layer button.
+
+For editing:
+* Click on Edit button >>> click anywhere inside the drawn polygon >>> move the boundary of polygon to edit the shape >>> to save these changes click on Continue >>> click on Add Layer button as shown in Figure 8.
+
+![image](https://github.com/user-attachments/assets/eb100da8-b261-4769-8c28-1acd39dbf5c3)
+_Figure 8 : DRAW/Create tool – Saving your drawing as a layer_
+
+Adding this layer of Area_of_interest helps in filtering the data. The steps to apply this filter is explained in next module.
+
+### Filtering layer data
 
