@@ -84,5 +84,15 @@ _Figure 8 : DRAW/Create tool – Saving your drawing as a layer_
 
 Adding this layer of Area_of_interest helps in filtering the data. The steps to apply this filter is explained in next module.
 
-### Filtering layer data
+## Filtering
 
+Within the layer setting (‘+’ Button) of each layer, there are two options available to filter the data,(as shown in Figure 9)
+
+1. Attribute Filtering : Filtering spatial data based on the attributes or values contained in the dataset of that particular layer is called [Attribute Filtering](https://support.esri.com/en-us/gis-dictionary/attribute-data). 
+2. Geometry Filtering : Filtering spatial data based on the shape, size, or spatial relationships of features is called Geometry Filtering.
+
+![image](https://github.com/user-attachments/assets/a25ef41d-c49a-44fc-a661-96a9b4c07e88)
+_Figure 9: Layer settings – filtering options_
+
+### 
+![image](https://github.com/user-attachments/assets/3bdc9941-e31f-450c-827c-87c29b30a1f5)
