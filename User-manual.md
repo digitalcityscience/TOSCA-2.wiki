@@ -49,7 +49,7 @@ To add and manage the layers on your map:
 * Hide layer Temporarily: In case of multiple added layers to the map, to temporarily hide some without deleting them, click the ![image](https://github.com/user-attachments/assets/ff1fb510-9040-4d9f-a06c-1fe3e0df8d1b)  button in the left corner of the respective layer. This will temporarily hide the layer from Map/view.
 
 ![image](https://github.com/user-attachments/assets/d374ecfe-e257-48b2-8a6e-338f63a6e2be)
-_Figure 4: ![image](https://github.com/user-attachments/assets/428cd18a-6962-4872-99c0-50c652a84c16)_
+_Figure 4: Changing or Editing Layer Settings and Filters_
 
 ### 2. Changing or Editing Layer Settings and Filters
 * Changing layer Colors : As we can see, each time the Data visualisation of the layer (line, polygon, points) is different and in random colours. To change the colour of any layer
