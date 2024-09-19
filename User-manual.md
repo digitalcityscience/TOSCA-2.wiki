@@ -160,7 +160,9 @@ _Figure 16: Select the target layer and create a buffer to save as a layer_
 * Filter the "Kochi Streetlights" layer by using the 'Buffer area' layer yu created under 'Geometry filtering' as shown in Figure 18 below.
 
 ![image](https://github.com/user-attachments/assets/f8ec1ae7-a9f4-4a09-a485-3332062a2350)
-_Figure 18: Use the created buffer to filter the layer_
+_Figure 17: Filter the target layer based on the created buffer_
 
-Now you can see that only two streetlights are within the buffer area of 200 metres from your chosen bus stops. You can now identify potential aprts in this radius to put new streetlights.
+Now you can see that only two streetlights (in green) in Figure 17 are within the buffer area of 200 metres from your chosen bus stops. You can now identify potential parts in this radius to put new streetlights.
 
+![image](https://github.com/user-attachments/assets/510d06b7-f8ef-492a-9473-24cf21068b23)
+_Figure 18: Filtered results on the basis of buffer_
