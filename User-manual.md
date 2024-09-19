@@ -138,3 +138,29 @@ _Figure 13: Attribute filtering – remove_
 It is also possible to apply multiple filter options for all layers by combing different criteria decided by the user.
 
 ## III. Buffer 
+The buffer tool can be used to create a buffer from a point, line or polygon, based on distance. The buffer layer created can then be saved and used as an input for geometric filtering. AN example is shown below:
+
+* Add the layer 'Bus stops' and 'Kochi Street Light' layer in the tool. Find the buffer tool on the right highlighted in Figure 14 below. 
+![image](https://github.com/user-attachments/assets/047455c5-61d9-429f-a336-db89dfe954a4)
+
+
+_Figure 14: Buffer tool_
+
+* Draw on the bus stops you want to create a buffer distance from like in the image below.
+
+![image](https://github.com/user-attachments/assets/6d431d02-177e-4025-8d19-13ca41bec70d)
+_Figure 15: Draw the point (or line, polygon) from where you want to create a buffer._
+
+* Go to the buffer tool >>> click on 'select a layer' >>> Put in a buffer value, eg. 200 metres, click on 'Create buffer' >>> Save the buffer layer with a name by clicking 'Add as a layer'
+
+![image](https://github.com/user-attachments/assets/5e4030b9-96e4-467e-a1d9-8618fe62ca9c)
+_Figure 16: Select the target layer and create a buffer to save as a layer_
+
+
+* Filter the "Kochi Streetlights" layer by using the 'Buffer area' layer yu created under 'Geometry filtering' as shown in Figure 18 below.
+
+![image](https://github.com/user-attachments/assets/f8ec1ae7-a9f4-4a09-a485-3332062a2350)
+_Figure 18: Use the created buffer to filter the layer_
+
+Now you can see that only two streetlights are within the buffer area of 200 metres from your chosen bus stops. You can now identify potential aprts in this radius to put new streetlights.
+
