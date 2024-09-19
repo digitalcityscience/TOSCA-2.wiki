@@ -137,4 +137,4 @@ _Figure 13: Attribute filtering – remove_
 
 It is also possible to apply multiple filter options for all layers by combing different criteria decided by the user.
 
-## Buffer 
+## III. Buffer 
