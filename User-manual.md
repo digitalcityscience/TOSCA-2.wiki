@@ -132,7 +132,7 @@ This filter will show in the Map only wards which has a higher population than 1
 * It is possible to add more than one attribute filters (e.g. area, name) by selecting one of the options from AND/OR  as shown in Figure 13, and repeating the process of attribute filtering as explained above.
 * To remove the attribute filter click on “X” button as shown in Figure 13.
 
-![image](https://github.com/user-attachments/assets/01b84069-1e15-4b8d-9eea-47666f4d0505)
+![image](https://github.com/user-attachments/assets/ae37e875-0762-430c-8905-e1c17764a11b)
 _Figure 13: Attribute filtering – remove_
 
 It is also possible to apply multiple filter options for all layers by combing different criteria decided by the user.
