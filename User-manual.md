@@ -40,7 +40,7 @@ _Top to bottom: ​​Figure 1 : Overview of the user interface_, _Figure 2 : Da
 * This will add the layer to the Map and also show it in the layer panel on the right as added. This function will provide convenience to keep track of the layers which are only required to perform the analysis and to avoid endlessly scrolling through the whole list every time.
 
 
-# Functionalities
+# 3. Functionalities
 ## I. Visualisation
 ### 1. Adding or Deleting a Layer to the map
 To add and manage the layers on your map: 
