@@ -41,7 +41,7 @@ _Top to bottom: ​​Figure 1 : Overview of the user interface_, _Figure 2 : Da
 
 
 # Functionalities
-## Visualisation
+## I. Visualisation
 ### 1. Adding or Deleting a Layer to the map
 To add and manage the layers on your map: 
 * Add layer: Click the "Add to Map" button below the layer to add the chosen layer to the map. This will add it both to the map and to the layer panel on the right. 
@@ -84,7 +84,7 @@ _Figure 8 : DRAW/Create tool – Saving your drawing as a layer_
 
 Adding this layer of Area_of_interest helps in filtering the data. The steps to apply this filter is explained in next module.
 
-## Filtering
+## II. Filtering
 
 Within the layer setting (‘+’ Button) of each layer, there are two options available to filter the data,(as shown in Figure 9)
 
@@ -95,5 +95,44 @@ Within the layer setting (‘+’ Button) of each layer, there are two options a
 
 _Figure 9: Layer settings – filtering options_
 
-### 
-![image](https://github.com/user-attachments/assets/3bdc9941-e31f-450c-827c-87c29b30a1f5)
+### 1. Geometry Filtering
+We saw in the previous module, how we can draw a polygon and add it as a temporary layer to the map. In this part, we will learn how to filter data based on this polygon/geometry.
+
+We continue with the same example layer of  “Chennai Roadways”, to filter and view only the ‘Roads’ which are within this newly drawn polygon.
+
+* Click on “+” sign in the “Chennai Roadways” layer panel >>> Click on the Geometry Filtering option in the expanded panel of the layer  >>> select the available option of the layer “drawn-area_of_interest” >>> click on "Add Filter" button given below as shown in Figure 10.
+
+![image](https://github.com/user-attachments/assets/74003e5b-5332-4dc4-96dd-b4b6b6e4326a)
+_Figure 10: Geometry filtering - apply_
+
+* This filter will show in the Map data of “Chennai Roadways” layer only within the drawn Polygon. 
+* This filter can easily be removed if required by simply clicking on “X” button as shown in Figure 11.
+
+![image](https://github.com/user-attachments/assets/0952a886-6758-48a9-9406-e7f13a013cc9)
+_Figure 11 : Geometry filtering - remove_
+
+### 2. Attribute Filtering
+Each spatial layer contains various information/values, like name, length, area, type, etc.(depending upon the type of layer) that are called attributes. Based on these attributes, we can filter each layer in the Map. e.g. filtering the layer of buildings based on its ‘area’, filtering the layer of roads based on its ‘type’ etc. Let’s understand this with an example:
+
+_I want to see all the wards in Chennai city, that has a population higher than 1,00,000:_
+
+* Add layer “Chennai wards” from ‘Datastores’ 
+* Click on “+” sign in the “Chennai wards” layer 
+* Click on the select panel below Attribute Filtering 
+* In the selection panel below, select “POPULATION” (here all available attribute properties of the layer will show up) 
+* Select "greater than or equal to" operand in the next input line
+* Add “1,00,000” in the 
+* Click on “Apply” as shown in Figure 12.
+
+![image](https://github.com/user-attachments/assets/1c3befac-52ed-42d4-acb8-496790ba87fd)
+_Figure 12: Attribute filtering - apply_
+
+This filter will show in the Map only wards which has a higher population than 1,00,000 as shown in Figure 13. 
+
+* It is possible to add more than one attribute filters (e.g. area, name) by selecting one of the options from AND/OR  as shown in Figure 13, and repeating the process of attribute filtering as explained above.
+* To remove the attribute filter click on “X” button as shown in Figure 13.
+
+![image](https://github.com/user-attachments/assets/01b84069-1e15-4b8d-9eea-47666f4d0505)
+_Figure 13: Attribute filtering – remove_
+
+It is also possible to apply multiple filter options for all layers by combing different criteria decided by the user.
