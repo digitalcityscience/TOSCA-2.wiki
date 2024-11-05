@@ -52,7 +52,7 @@ Give a name to the layer under 'Data source name' and 'Description'.
 
 ![40](https://github.com/user-attachments/assets/af9d3e0d-cac6-4ef3-b15f-46ad0dd1abd7)
 
-10. Choose '\' -> '\mnt' 
+10. Choose ' \ ' -> '\mnt' 
 
 <img width="1278" alt="41-2" src="https://github.com/user-attachments/assets/d56ed38b-e9be-4e58-b62f-85ff9f6d3845">
 
