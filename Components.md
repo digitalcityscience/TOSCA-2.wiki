@@ -2,7 +2,26 @@
 
 This project follows a modular component-based architecture using **Vue 3**. Components are categorized into logical groups and stored inside the `src/components/` directory. This section provides an in-depth explanation of each folder, its purpose, and when to use the components inside it.
 
-## Component Structure
+## **Component Library**
+
+This project extensively uses **PrimeVue** as a component library for UI elements such as buttons, dialogs, tables, and forms. PrimeVue components are used across the project to ensure consistency, responsiveness, and accessibility.
+
+**Key PrimeVue Components Used:**
+- `Button` – Used for standard actions across the application.
+- `Dialog` – Provides modal dialogs for various interactions.
+- `DataTable` – Displays structured tabular data with sorting and filtering capabilities.
+- `Dropdown` – Used for selecting options from predefined lists.
+- `InputText` – Handles user input fields.
+
+**Where & How PrimeVue is Used:**
+- All form elements use PrimeVue components (`InputText`, `Dropdown`, `Button`, etc.).
+- Data listings and tables are implemented using `DataTable`.
+- Dialogs (`Dialog`) are used for pop-up interactions.
+- Styled UI elements such as buttons, panels, and tooltips come from PrimeVue.
+
+Developers should use **PrimeVue components** instead of manually styling basic UI elements to maintain design consistency.
+
+## **Component Structure**
 
 ```
 📂 components
@@ -95,7 +114,4 @@ This project follows a modular component-based architecture using **Vue 3**. Com
 - **Reusability**: Extract reusable UI elements into `Base/` components.
 - **Lazy Loading**: Load components dynamically to improve performance.
 
----
-
-This breakdown helps developers understand where and when to use each component efficiently. For further details on implementation, refer to each folder's README or respective documentation sections.
-
+By leveraging **PrimeVue components** and modular architecture, the UI remains consistent, scalable, and easy to maintain.
