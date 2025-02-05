@@ -31,10 +31,10 @@ Contains reusable Vue components categorized into logical groups. Example:
 ```
 📂 components
  ┣ 📂 Base            # Base UI components
- ┣ 📂 Data            # Data visualization components
+ ┣ 📂 Data            # Geoserver Data listing components
  ┣ 📂 Geostories      # Geospatial storytelling components
  ┣ 📂 Map             # Mapping-related components
- ┣ 📂 Participation   # User participation UI
+ ┣ 📂 Participation   # Citizen participation UI
 ```
 
 #### **core/**
@@ -57,10 +57,10 @@ Manages global state using Pinia.
 📂 store
  ┣ 📜 buffer.ts        # Buffering-related state management
  ┣ 📜 draw.ts          # Drawing tools state management
- ┣ 📜 filter.ts        # Filtering state management
+ ┣ 📜 filter.ts        # Layer filtering state management
  ┣ 📜 geoserver.ts     # Geoserver interaction state
  ┣ 📜 map.ts           # Map-related state
- ┣ 📜 participation.ts # Participation-related state
+ ┣ 📜 participation.ts # Citizen Participation-related state
 ```
 
 #### **views/**
@@ -68,7 +68,7 @@ Defines page-level Vue components corresponding to different routes.
 ```
 📂 views
  ┣ 📜 MapView.vue          # Main map page
- ┣ 📜 ParticipationView.vue # Participation feature page
+ ┣ 📜 ParticipationView.vue # Citizen Participation feature
 ```
 
 #### **main.ts**
