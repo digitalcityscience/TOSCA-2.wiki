@@ -43,111 +43,94 @@ import { ref } from "vue";
 export const useMapStore = defineStore("map", () => {
     const map = ref<any>();
     const layersOnMap = ref<LayerObjectWithAttributes[]>([]);
-    async function addMapDataSource(
-        params: SourceParams
-    ): Promise<SourceSpecification> {
-        const { sourceType, identifier } = params;
+        async function addMapLayer(
+        params: LayerParams
+    ): Promise<AddLayerObject | undefined> {
+        const {
+            sourceType,
+            identifier,
+            layerType,
+            layerStyle,
+            displayName,
+            sourceIdentifier,
+            showOnLayerList = true,
+        } = params;
         if (isNullOrEmpty(map.value)) {
-            throw new Error("There is no map to add source");
+            throw new Error("There is no map to add layer");
         }
         if (identifier === "") {
-            throw new Error("Identifier is required to add source");
+            throw new Error("Identifier is required to add layer");
+        }
+        // Additional validation for geoserver source type
+        if (sourceType === "geoserver" && !("geoserverLayerDetails" in params)) {
+            throw new Error("Layer details required to add geoserver layers");
+        }
+        // Additional validation for geojson source type
+        if (sourceType === "geojson" && !("geoJSONSrc" in params)) {
+            throw new Error("GeoJSON data required to add GeoJSON layers");
+        }
+        const styling = generateStyling(layerType, layerStyle);
+        const source = sourceIdentifier ?? identifier;
+
+        const layerObject: CustomAddLayerObject = {
+            id: identifier,
+            source,
+            sourceType,
+            type: layerType,
+            showOnLayerList,
+            ...styling,
+            // Conditional properties
+            ...(sourceType === "geoserver" && params.sourceLayer != null
+                ? { "source-layer": params.sourceLayer }
+                : {}),
+            ...(sourceType === "geojson" && params.isFilterLayer
+                ? {
+                    filterLayer: params.isFilterLayer,
+                }
+                : {}),
+            ...(sourceType === "geojson" &&
+      (params.isFilterLayer ||
+        (params.isDrawnLayer !== undefined && params.isDrawnLayer))
+                ? {
+                    layerData: params.geoJSONSrc,
+                }
+                : {}),
+            ...(displayName !== undefined && displayName !== ""
+                ? { displayName }
+                : {}),
+        };
+        // check if layer is raster type and add before vector layers
+        let beforeId;
+        let index;
+        if (layerType === "raster") {
+            const firstVectorLayer = layersOnMap.value.find((layer) => {
+                return layer.type !== "raster";
+            });
+            const indexOfFirstVectorLayer = layersOnMap.value.findIndex((layer) => {
+                return layer.type !== "raster";
+            });
+            if (indexOfFirstVectorLayer !== -1) {
+                index = indexOfFirstVectorLayer;
+            }
+            if (firstVectorLayer !== undefined) {
+                beforeId = firstVectorLayer.id;
+            }
+        }
+        // add layer object to map
+        map.value?.addLayer(layerObject as AddLayerObject, beforeId);
+        if (map.value?.getLayer(identifier) === undefined) {
+            throw new Error(`Couldn't add requested layer: ${identifier}`);
         }
         if (sourceType === "geoserver") {
-            if (params.layer === undefined) {
-                throw new Error("Layer information required to add geoserver sources");
-            }
-            if (params.workspaceName === undefined || params.workspaceName === "") {
-                throw new Error("Workspace name required to add geoserver sources");
-            }
-            if (params.sourceProtocol !== undefined || params.sourceProtocol !== "") {
-                if (params.sourceProtocol === "wms") {
-                    if (params.sourceDataType === "raster") {
-                        map.value?.addSource(identifier, {
-                            type: "raster",
-                            tiles: [
-                                `${import.meta.env.VITE_GEOSERVER_BASE_URL}/wms
-								?REQUEST=GetMap
-								&SERVICE=WMS
-								&VERSION=1.3.0
-								&LAYERS=${params.workspaceName}:${
-    (params.layer as GeoserverRasterTypeLayerDetail).coverage.name
-}
-								&STYLES=
-								&CRS=EPSG:3857
-								&WIDTH=256
-								&HEIGHT=256
-								&BBOX={bbox-epsg-3857}
-								&transparent=true
-								&format=image/png
-								&TILED=true`,
-                            ],
-                        });
-                    }
-                    if (params.sourceDataType === "vector") {
-                        /**
-             * @todo Add WMS Vector source handling
-             */
-                        // map.value.addSource(identifier, {
-                        // type: "vector",
-                        // tiles: [
-                        // `${import.meta.env.VITE_GEOSERVER_BASE_URL}/gwc/service/wmts
-                        // ?REQUEST=GetTile&SERVICE=WMTS&VERSION=1.0.0
-                        // &LAYER=${params.workspaceName}:${(params.layer as GeoServerVectorTypeLayerDetail).featureType.name}
-                        // &STYLE=
-                        // &TILEMATRIX=EPSG:900913:{z}
-                        // &TILEMATRIXSET=EPSG:900913
-                        // &TILECOL={x}
-                        // &TILEROW={y}
-                        // &format=application/vnd.mapbox-vector-tile`,
-                        // ],
-                        // });
-                    }
-                }
-                if (params.sourceProtocol === "wmts") {
-                    if (params.sourceDataType === "raster") {
-                        /**
-             * @todo Add WMTS Raster source handling
-             */
-                    }
-                    if (params.sourceDataType === "vector") {
-                        map.value?.addSource(identifier, {
-                            type: "vector",
-                            tiles: [
-                                `${import.meta.env.VITE_GEOSERVER_BASE_URL}/gwc/service/wmts
-								?REQUEST=GetTile&SERVICE=WMTS&VERSION=1.0.0
-								&LAYER=${params.workspaceName}:${
-    (params.layer as GeoServerVectorTypeLayerDetail).featureType
-        .name
-}
-								&STYLE=
-								&TILEMATRIX=EPSG:900913:{z}
-								&TILEMATRIXSET=EPSG:900913
-								&TILECOL={x}
-								&TILEROW={y}
-								&format=application/vnd.mapbox-vector-tile`,
-                            ],
-                        });
-                    }
-                }
+            (layerObject as LayerObjectWithAttributes).details =
+        params.geoserverLayerDetails;
+            if (params.workspaceName !== undefined) {
+                (layerObject as LayerObjectWithAttributes).workspaceName =
+          params.workspaceName;
             }
         }
-        if (sourceType === "geojson") {
-            if (params.geoJSONSrc === undefined) {
-                throw new Error("GeoJSON data required to add GeoJSON sources");
-            }
-            map.value?.addSource(identifier, {
-                type: "geojson",
-                data: params.geoJSONSrc,
-            });
-        }
-        const addedSource = map.value?.getSource(identifier);
-        if (addedSource !== undefined) {
-            console.log(`Source ${identifier} added successfully`);
-            return addedSource as SourceSpecification;
-        } else {
-            throw new Error(`Couldn't add requested source: ${identifier}`);
-        }
+        add2MapLayerList(layerObject as LayerObjectWithAttributes, index);
+        return map.value.getLayer(identifier) as AddLayerObject;
     }
 
     return {
