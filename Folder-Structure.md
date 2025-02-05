@@ -8,11 +8,11 @@ This section provides a detailed breakdown of the project's folder structure, ex
  ┣ 📂 public            # Static assets
  ┣ 📂 src               # Application source code
  ┃ ┣ 📂 components      # Reusable Vue components
- ┃ ┣ 📂 core           # Core utilities and helpers
- ┃ ┣ 📂 router         # Vue Router configuration
- ┃ ┣ 📂 store          # Pinia state management
- ┃ ┣ 📂 views          # Page-level components
- ┃ ┣ 📜 main.ts        # Entry point of the app
+ ┃ ┣ 📂 core            # Core utilities and helpers
+ ┃ ┣ 📂 router          # Vue Router configuration
+ ┃ ┣ 📂 store           # Pinia state management
+ ┃ ┣ 📂 views           # Page-level components
+ ┃ ┣ 📜 main.ts         # Entry point of the app
  ┣ 📜 package.json      # Project dependencies
  ┣ 📜 tsconfig.json     # TypeScript configuration
  ┣ 📜 vite.config.ts    # Vite configuration
@@ -67,7 +67,7 @@ Manages global state using Pinia.
 Defines page-level Vue components corresponding to different routes.
 ```
 📂 views
- ┣ 📜 MapView.vue          # Main map page
+ ┣ 📜 MapView.vue           # Main map page
  ┣ 📜 ParticipationView.vue # Citizen Participation feature
 ```
 
