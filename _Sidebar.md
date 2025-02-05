@@ -17,6 +17,3 @@
 - [Filtering & Data Processing](Filtering)
 - [API & Backend Configuration](API-Configuration)
 - [Testing](Testing)
-
----
-[Home](Home)
