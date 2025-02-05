@@ -38,7 +38,8 @@ const router = createRouter({
                 default: MapView
             },
             meta: {
-                sidebar: "workspace"
+                sidebar: "workspaceListing",
+                sidebarPosition:"left"
             }
         }
     ]
@@ -76,7 +77,7 @@ Routes can include dynamic segments:
 
 ```ts
 const routes = [
-  { path: '/campaign/:id', component: () => import('@/views/CampaignDetail.vue') }
+  { path: "campaign-detail/:campaignURL", name:"campaign-details", component: async () => await import("../components/Participation/CampaignDetail.vue"), props: true }
 ];
 ```
 
@@ -86,22 +87,8 @@ Access parameters in components:
 <script setup>
 import { useRoute } from 'vue-router';
 const route = useRoute();
-console.log(route.params.id);
+console.log(route.params. campaignURL);
 </script>
-```
-
-### **Navigation Guards**
-Guards control route access. Example: Require authentication before accessing a route.
-
-```ts
-router.beforeEach((to, from, next) => {
-  const isAuthenticated = !!localStorage.getItem('token');
-  if (to.meta.requiresAuth && !isAuthenticated) {
-    next('/login');
-  } else {
-    next();
-  }
-});
 ```
 
 ### **Lazy Loading Routes**
@@ -109,7 +96,7 @@ Improve performance by loading routes on demand:
 
 ```ts
 const routes = [
-  { path: '/lazy', component: () => import('@/views/LazyView.vue') }
+  { path: "", name:"participation-home", component: async () => await import("../components/Participation/ParticipationHome.vue") },
 ];
 ```
 
