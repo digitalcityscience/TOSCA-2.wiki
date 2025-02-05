@@ -1,5 +1,7 @@
 # Documentation
 
+Welcome to the TOSCA Wiki! You'll find both user and developer documentation here.
+
 ## User Documentation
 - [Introduction](Introduction)
 - [User Manual](User-manual) 
