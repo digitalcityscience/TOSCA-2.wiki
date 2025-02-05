@@ -16,7 +16,7 @@ This project is a **Vue 3** application using **TypeScript** and **Pinia** for s
 - **Dynamic filtering and data visualization**
 - **PrimeVue for UI components**
 - **TypeScript for type safety**
-- **Unit testing with Jest**
+- **Unit testing with Vitest**
 
 ## Folder Structure
 
