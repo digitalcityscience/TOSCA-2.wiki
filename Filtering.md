@@ -2,6 +2,16 @@
 
 This project provides advanced filtering and data processing capabilities using **GeoServer**, **Turf.js**, and **Pinia** for managing filter states. Filters can be applied to **vector layers** and are integrated into the **MapLibre** map system.
 
+## **Important Note on Function Documentation**
+Each function in the project is documented using **TSDoc comments** within its respective file. For detailed explanations of function parameters, return values, and usage, please refer directly to the corresponding source files in the project.
+
+For example:
+- **API functions** → Check `store/geoserver.ts` and `store/participation.ts`.
+- **Filtering functions** → See `components/Map/Layer/Filter/AttributeFiltering.vue` and `GeometryFiltering.vue`.
+- **State management functions** → Refer to `store/map.ts`, `store/filter.ts`, etc.
+
+For a complete breakdown of how each function works, refer to its respective TypeScript file and its TSDoc comments.
+
 ## **Technology Stack**
 - **GeoServer** – Provides vector layers for filtering.
 - **Turf.js** – Performs geometric and spatial queries.
