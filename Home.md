@@ -29,7 +29,9 @@ For contributors and developers working on TOSCA, this section provides technica
 - **[Environment & Configuration Files](Environment-&-Configuration-Files)** – Managing configuration files.
 
 ## 🔍 Need Help?
-If you have questions or need further assistance, feel free to open an issue in the repository or reach out to the development team.
+If you have questions or need further assistance:
+- **End-users** can visit the [Discussions](https://github.com/your-repo-name/discussions) section to ask questions or seek support.
+- **Developers** can report issues or contribute via the [Issues](https://github.com/your-repo-name/issues) section.
 
 Happy exploring! 🚀
 
