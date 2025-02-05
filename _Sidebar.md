@@ -1,14 +1,22 @@
 # Documentation
 
 ## User Documentation
-- [Getting Started](Getting-Started)
-- [User Guide](User-Guide)
-- [FAQs](FAQs)
-
+- [Introduction](Introduction)
+- [User Manual](User-manual) 
+- [Citizen participation campaign creation](Citizen-participation-campaign-creation)
+- [Data Upload Guide](Data-Upload-Guide)
+- [Read me before deploying TOSCA](Read-me-before-deploying-TOSCA)
 ## Developer Documentation
-- [Project Structure](Project-Structure)
-- [API Reference](API-Reference)
-- [Deployment Guide](Deployment-Guide)
+- [Home](Developer-Documentation-Introduction)
+- [Getting Started](Getting-Started)
+- [Folder Structure](Folder-Structure)
+- [State Management (Pinia)](State-Management)
+- [Routing (Vue Router)](Routing)
+- [Components & UI](Components)
+- [Map System](Map-System)
+- [Filtering & Data Processing](Filtering)
+- [API & Backend Configuration](API-Configuration)
+- [Testing](Testing)
 
 ---
 [Home](Home)
