@@ -2,6 +2,16 @@
 
 This project integrates **MapLibre** for rendering interactive maps and **GeoServer** for spatial data management. The map system enables users to visualize, interact with, and manipulate geospatial data efficiently.
 
+## **Important Note on Function Documentation**
+Each function in the project is documented using **TSDoc comments** within its respective file. For detailed explanations of function parameters, return values, and usage, please refer directly to the corresponding source files in the project.
+
+For example:
+- **API functions** → Check `store/geoserver.ts` and `store/participation.ts`.
+- **Filtering functions** → See `components/Map/Layer/Filter/AttributeFiltering.vue` and `GeometryFiltering.vue`.
+- **State management functions** → Refer to `store/map.ts`, `store/filter.ts`, etc.
+
+For a complete breakdown of how each function works, refer to its respective TypeScript file and its TSDoc comments.
+
 ## **Technology Stack**
 - **MapLibre** – Client-side map rendering.
 - **GeoServer** – Backend for serving spatial data.
