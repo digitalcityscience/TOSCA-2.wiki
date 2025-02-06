@@ -31,7 +31,7 @@ For contributors and developers working on TOSCA, this section provides technica
 ## 🔍 Need Help?
 If you have questions or need further assistance:
 - **End-users** can visit the [Discussions](https://github.com/your-repo-name/discussions) section to ask questions or seek support.
-- **Developers** can report issues or contribute via the [Issues](https://github.com/your-repo-name/issues) section.
+- **Developers** can report issues or contribute via the [Issues](https://github.com/digitalcityscience/TOSCA-2/issues) section.
 
 Happy exploring! 🚀
 
